@@ -78,8 +78,8 @@ highwayDelight/
    ```
 
 4. **Access the application**
-   - Frontend: http://localhost:5173
-   - Backend API: http://localhost:5000/api
+   - Frontend: https://highway-delite-assignment-khaki.vercel.app
+   - Backend API: https://highwaydeliteassignment-lbei.onrender.com
 
 ## API Endpoints
 
